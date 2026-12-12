@@ -89,8 +89,6 @@ class DreameVacuumEntity(CoordinatorEntity, StateVacuumEntity):
         | VacuumEntityFeature.STOP
         | VacuumEntityFeature.RETURN_HOME
         | VacuumEntityFeature.LOCATE
-        | VacuumEntityFeature.BATTERY
-        | VacuumEntityFeature.STATUS
         | VacuumEntityFeature.FAN_SPEED
         | VacuumEntityFeature.STATE
     )
